@@ -43,8 +43,8 @@ export class AssetSelectorNodeSelectableExampleComponent {
   model: IIdentified;
 
   isNodeSelectable = (node) => {
-    // Only allow selecting assets of type building
-    return node.mo.type === 'building';
+    // Only allow selecting assets of type building; a "Load more" node has no managed object
+    return node.mo?.type === 'building';
   };
 
   selectionChanged(e) {
