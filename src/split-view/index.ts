@@ -57,6 +57,14 @@ root.add(
 
 root.add(
   new NavigatorNode({
+    path: '/split-view/embedded-page',
+    label: 'Embedded page example',
+    icon: 'window-restore',
+  }),
+);
+
+root.add(
+  new NavigatorNode({
     path: '/split-view/empty-state',
     label: 'Empty states example',
     icon: 'inbox',

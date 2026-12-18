@@ -370,6 +370,13 @@ export default {
         scope: 'self',
       },
       {
+        name: 'Split view embedded page',
+        module: 'SplitViewEmbeddedPageExampleModule',
+        path: './src/split-view/embedded-page-example/split-view-embedded-page-example.module.ts',
+        description: 'A sample for split view details that embed a page filling the panel.',
+        scope: 'self',
+      },
+      {
         name: 'Split view empty states',
         module: 'SplitViewEmptyStateExampleModule',
         path: './src/split-view/empty-state-example/split-view-empty-state-example.module.ts',

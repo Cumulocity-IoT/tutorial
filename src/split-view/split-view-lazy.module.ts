@@ -48,6 +48,13 @@ const routes: Routes = [
       ),
   },
   {
+    path: 'embedded-page',
+    loadComponent: () =>
+      import('./embedded-page-example/split-view-embedded-page-example.component').then(
+        (m) => m.SplitViewEmbeddedPageExampleComponent,
+      ),
+  },
+  {
     path: 'empty-state',
     loadComponent: () =>
       import('./empty-state-example/split-view-empty-state-example.component').then(

@@ -1,0 +1,39 @@
+<c8y-title>{{ 'Configuration' | translate }}</c8y-title>
+
+<c8y-sv
+  [initialSelection]="pages[0]"
+  [resizableConfig]="{ trackId: 'codex-split-view-embedded-page' }"
+  (selectionChange)="selected.set($event)"
+>
+  <c8y-sv-list [title]="'Configuration list' | translate" [showEmptyState]="pages.length === 0">
+    <c8y-list-group>
+      @for (page of pages; track page.id) {
+        <c8y-li [c8ySvListItem]="page">
+          <c8y-li-icon>
+            <i [c8yIcon]="page.icon" aria-hidden="true"></i>
+          </c8y-li-icon>
+          <c8y-li-body>{{ page.label }}</c8y-li-body>
+        </c8y-li>
+      }
+    </c8y-list-group>
+  </c8y-sv-list>
+
+  <!-- important -->
+  <c8y-sv-details
+    emptyStateIcon="cog"
+    [emptyStateTitle]="'No configuration selected' | translate"
+    [emptyStateSubtitle]="'Select a configuration from the list to view it.' | translate"
+    [title]="selected()?.label"
+    [fillHeight]="true"
+  >
+    @if (selected(); as page) {
+      <iframe
+        class="flex-grow fit-w"
+        style="border: none"
+        [title]="page.label"
+        [srcdoc]="page.content"
+      ></iframe>
+    }
+  </c8y-sv-details>
+  <!-- /important -->
+</c8y-sv>
