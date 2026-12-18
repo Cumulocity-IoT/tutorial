@@ -574,6 +574,13 @@ export default {
         scope: 'self',
       },
       {
+        name: 'Context indicators',
+        module: 'TextTranslationContextIndicatorsModule',
+        path: './src/translations/text-translation/context-indicators-translation/text-translation-context-indicators.module.ts',
+        description: 'A sample for all kinds of context indicators in texts to be translated.',
+        scope: 'self',
+      },
+      {
         name: 'Text translation by gettext',
         module: 'TextTranslationGettextModule',
         path: './src/translations/text-translation/gettext-translation/text-translation-gettext.module.ts',
